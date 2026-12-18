@@ -48,6 +48,7 @@ There are three possible ways to run code, listed in rough order of desirability
 ### Code style
 
 - Follow the tidyverse style guide
+- Before designing a new function or changing an existing interface (arguments, return values, errors), read the relevant chapters of the tidy design principles: <https://design.tidyverse.org>.
 - Always run `air format .` after generating code. (air is bundled with Positron so look there if you can't otherwise find it.)
 - Use the base pipe operator (`|>`), not the magrittr pipe (`%>%`).
 - Use `\() ...` for single-line anonymous functions. For all other cases, use `function() {...}`.
